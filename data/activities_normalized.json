@@ -2936,5 +2936,18 @@
     "start_date_local": "2026-11-27T10:04:22",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-11-28",
+    "distance": 27465.619140625,
+    "elevation_gain": 179.0,
+    "id": "25228005465",
+    "moving_time": 8881.125,
+    "name": "Cedar Hills - Run Workout",
+    "raw_activity_type": "running",
+    "raw_type": "running",
+    "start_date_local": "2026-11-28T07:55:21",
+    "type": "Run",
+    "year": 2026
   }
 ]
