@@ -2988,5 +2988,18 @@
     "start_date_local": "2026-12-02T10:25:32",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-03",
+    "distance": 11777.740234375,
+    "elevation_gain": 0.0,
+    "id": "25285844942",
+    "moving_time": 3536.2340087890625,
+    "name": "Treadmill Running",
+    "raw_activity_type": "treadmill_running",
+    "raw_type": "treadmill_running",
+    "start_date_local": "2026-12-03T21:08:13",
+    "type": "VirtualRun",
+    "year": 2026
   }
 ]
