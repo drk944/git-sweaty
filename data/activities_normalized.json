@@ -3001,5 +3001,31 @@
     "start_date_local": "2026-12-03T21:08:13",
     "type": "VirtualRun",
     "year": 2026
+  },
+  {
+    "date": "2026-12-04",
+    "distance": 10221.33984375,
+    "elevation_gain": 106.0,
+    "id": "25294150103",
+    "moving_time": 3598.1609497070312,
+    "name": "Cedar Hills Running",
+    "raw_activity_type": "running",
+    "raw_type": "running",
+    "start_date_local": "2026-12-04T15:13:07",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-05",
+    "distance": 13727.7001953125,
+    "elevation_gain": 0.0,
+    "id": "25300453714",
+    "moving_time": 4727.8380126953125,
+    "name": "Treadmill Running",
+    "raw_activity_type": "treadmill_running",
+    "raw_type": "treadmill_running",
+    "start_date_local": "2026-12-05T05:58:06",
+    "type": "VirtualRun",
+    "year": 2026
   }
 ]
