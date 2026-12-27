@@ -1679,6 +1679,13 @@
       "subtype": "running",
       "type": "Run",
       "year": 2026
+    },
+    {
+      "date": "2026-12-26",
+      "hour": 20,
+      "subtype": "treadmill_running",
+      "type": "VirtualRun",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -3527,6 +3534,15 @@
           "distance": 3251.219970703125,
           "elevation_gain": 0.0,
           "moving_time": 2117.0
+        },
+        "2026-12-26": {
+          "activity_ids": [
+            "25517182262"
+          ],
+          "count": 1,
+          "distance": 6453.43994140625,
+          "elevation_gain": 0.0,
+          "moving_time": 2490.81201171875
         }
       },
       "Walk": {
@@ -3745,7 +3761,7 @@
       }
     }
   },
-  "generated_at": "2026-12-26T19:15:04.662880+00:00",
+  "generated_at": "2026-12-27T19:23:03.114524+00:00",
   "other_bucket": "OtherSports",
   "repo": "drk944/git-sweaty",
   "source": "garmin",
