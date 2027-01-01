@@ -3170,5 +3170,31 @@
     "start_date_local": "2026-12-30T10:43:40",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-31",
+    "distance": 31.440000534057617,
+    "elevation_gain": 3.0,
+    "id": "25572557130",
+    "moving_time": 24.0,
+    "name": "Walking",
+    "raw_activity_type": "walking",
+    "raw_type": "walking",
+    "start_date_local": "2026-12-31T18:00:47",
+    "type": "Walk",
+    "year": 2026
+  },
+  {
+    "date": "2027-01-01",
+    "distance": 8653.5498046875,
+    "elevation_gain": 112.0,
+    "id": "25579164090",
+    "moving_time": 4930.593994140625,
+    "name": "Cedar Hills Running",
+    "raw_activity_type": "running",
+    "raw_type": "running",
+    "start_date_local": "2027-01-01T09:02:32",
+    "type": "Run",
+    "year": 2027
   }
 ]
